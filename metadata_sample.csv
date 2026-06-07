@@ -1,0 +1,11 @@
+patient_id,fibrosis_stage,cirrhosis_label,age,sex,split
+PAT_0000,F0,0,35,M,train
+PAT_0001,F1,0,42,F,train
+PAT_0002,F2,0,48,M,validation
+PAT_0003,F3,0,55,F,test
+PAT_0004,F4,1,62,M,train
+PAT_0005,F0,0,38,F,train
+PAT_0006,F1,0,44,M,validation
+PAT_0007,F2,0,51,F,test
+PAT_0008,F3,0,58,M,train
+PAT_0009,F4,1,65,F,train
